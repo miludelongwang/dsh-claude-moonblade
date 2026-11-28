@@ -19,15 +19,16 @@ window.__ModuleLoader__.load({
     const { useCallback, useEffect, useMemo, useRef, useState } = React
 
     const NS = 'claude.moonblade'
-    const SETTINGS_KEY = 'dsh-claude-moonblade:v1'
+    const SETTINGS_KEY = 'dsh-claude-moonblade:v2'
     const MEDIA_BASE = '/dsh-claude-moonblade/media/'
     const FADE_START = 10.767
     const FADE_SECONDS = 1.2
     const SKIP_SECONDS = 0.9
+    const DEFAULT_RESIDUAL_ALPHA = 0.1
     const DEFAULT_SETTINGS = {
       playIntro: true,
       loopBackground: true,
-      residualAlpha: 0.25,
+      residualAlpha: DEFAULT_RESIDUAL_ALPHA,
       introVolume: 1,
       muted: false,
     }
@@ -341,7 +342,7 @@ window.__ModuleLoader__.load({
           if (introRef.current) introRef.current.pause()
           phaseRef.current = 'loop'
           setPhase('loop')
-          setStageAlpha(clamp(settingsRef.current.residualAlpha, 0, 0.8, 0.25))
+          setStageAlpha(clamp(settingsRef.current.residualAlpha, 0, 0.8, DEFAULT_RESIDUAL_ALPHA))
           setFadeMs(typeof fade === 'number' ? fade : FADE_SECONDS * 1000)
           setSubIndex(-1)
           subRef.current = -1
@@ -374,7 +375,7 @@ window.__ModuleLoader__.load({
         if (phaseRef.current !== 'intro') return
         phaseRef.current = 'residual'
         setPhase('residual')
-        setStageAlpha(clamp(settingsRef.current.residualAlpha, 0, 0.8, 0.25))
+        setStageAlpha(clamp(settingsRef.current.residualAlpha, 0, 0.8, DEFAULT_RESIDUAL_ALPHA))
         setFadeMs(FADE_SECONDS * 1000)
       }, [])
 
@@ -646,7 +647,7 @@ window.__ModuleLoader__.load({
       }, [])
 
       const setResidual = (value) => {
-        const alpha = clamp(value, 0, 0.8, 0.25)
+        const alpha = clamp(value, 0, 0.8, DEFAULT_RESIDUAL_ALPHA)
         setSettings((current) => ({ ...current, residualAlpha: alpha }))
         if (phaseRef.current === 'loop' || phaseRef.current === 'residual') setStageAlpha(alpha)
       }

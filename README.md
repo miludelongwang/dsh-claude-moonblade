@@ -3,8 +3,11 @@
 给 [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) 的 DSH Web GUI 加一段开屏：每次打开或刷新界面，先播放 Claude 桌面端同人动画「月下持剑少女」——金色线稿到上色、剑光、火凤与烟花、英文字幕和音效，再淡到半透明循环背景，最后透出真正的 DSH 界面。
 
 **非 Anthropic 官方产品**，与 Anthropic 无关；动画素材来自 [wynneceles/ai-boot-animations](https://github.com/wynneceles/ai-boot-animations) 的 `claude/` 目录，按 CC BY-NC-ND 4.0 原样使用（不可商用、不可修改后再发布）。详见 [NOTICE.md](NOTICE.md) 与 [assets/LICENSE.md](assets/LICENSE.md)。
+![Clip_2026-11-29_03-34-47](docs/clip-2026-11-29-03-34-47.png)
 
-![预览](docs/preview.svg)
+![Clip_2026-11-29_03-30-37](docs/clip-2026-11-29-03-30-37.png)
+
+
 
 ## 功能
 
@@ -24,13 +27,7 @@
 
 ## 安装
 
-### 从插件市场（dshmarket / 发现）
-
-在 DSH 里打开 **插件 → 插件市场**（旧版是 **设置 → 插件市场**；dsh 0.2.1+ 也可用 **插件 → 发现**，索引源加 `https://cdn.jsdelivr.net/npm/dsh-plugin-catalog/index.json`），搜索 `dsh-claude-moonblade` 或「月下持剑少女」，点 **安装**。
-
-> 市场条目审核与索引同步需要时间；如果暂时搜不到，请用下面的 npm 方式安装。
-
-### 从 npm（手动安装）
+### 从 npm（推荐）
 
 在 DSH 的「插件」页 **Add plugin** 里填 `dsh-claude-moonblade`，或：
 
@@ -38,8 +35,11 @@
 dsh plugin --profile desktop add dsh-claude-moonblade
 ```
 
-装好后刷新 DSH 页面（或重启桌面版）即可看到开屏。
+### 从插件市场（dshmarket / 发现）
 
+在 DSH 里打开 **插件 → 插件市场**，搜索 `dsh-claude-moonblade` 或「月下持剑少女」，点 **安装**。
+
+装好后刷新 DSH 页面（或重启桌面版）即可看到开屏。
 ### 本地目录开发
 
 在仓库根目录用 DSH 的 `plugin_manager` 选择 `install_bundle`，target 指向本目录；或：
@@ -98,4 +98,4 @@ npm pack --dry-run            # 检查发布文件
 
 ## English
 
-Moonlit Sword Maiden — a fan-made Claude-desktop boot animation for the DeepSeek Harness Web GUI. Plays a 22-second intro with subtitles and sound, fades into the app at 10.767 s, then leaves a translucent looping background. Skip with the top-right button or `Esc`/`Space`; the crescent button at the bottom-right holds opacity, volume, replay and turn-off controls. The unmodified 1080p HEVC videos are bundled (CC BY-NC-ND 4.0, not for commercial use or modified redistribution); an original vector scene covers devices that cannot decode HEVC. Install from the plugin market (`Plugins → Plugin market`, or `Discover` with the `dsh-plugin-catalog` index) by searching for `dsh-claude-moonblade`; if the listing has not synced yet, use `dsh plugin --profile desktop add dsh-claude-moonblade`. Not affiliated with Anthropic.
+Moonlit Sword Maiden — a fan-made Claude-desktop boot animation for the DeepSeek Harness Web GUI. Plays a 22-second intro with subtitles and sound, fades into the app at 10.767 s, then leaves a translucent looping background. Skip with the top-right button or `Esc`/`Space`; the crescent button at the bottom-right holds opacity, volume, replay and turn-off controls. The unmodified 1080p HEVC videos are bundled (CC BY-NC-ND 4.0, not for commercial use or modified redistribution); an original vector scene covers devices that cannot decode HEVC. Not affiliated with Anthropic.

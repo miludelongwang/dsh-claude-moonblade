@@ -1,6 +1,6 @@
 {
   "name": "dsh-claude-moonblade",
-  "version": "0.1.0",
+  "version": "0.1.5",
   "description": "Moonlit Sword Maiden boot animation for DeepSeek Harness: plays the fan-made Claude-desktop opening on launch, with subtitles, skip, sound and a translucent looping background. · 月下持剑少女：DSH 启动开屏，内置原片并带原创矢量兜底。",
   "type": "module",
   "main": "index.js",
@@ -8,7 +8,7 @@
     ".": "./index.js",
     "./client": "./client.js",
     "./locale/*.json": "./locale/*.json",
-    "./icon": "./icon.svg",
+    "./icon": "./icon-180.png",
     "./package.json": "./package.json",
     "./cordis.patch.yml": "./cordis.patch.yml"
   },
@@ -20,6 +20,7 @@
     "locale",
     "docs",
     "icon.svg",
+    "icon-180.png",
     "README.md",
     "NOTICE.md",
     "LICENSE"
