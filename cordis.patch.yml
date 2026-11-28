@@ -1,0 +1,8 @@
+# dsh-claude-moonblade bundle patch.
+#
+# One Host row serves the bundled intro/loop videos over a same-origin HTTP
+# route with byte-range support; the browser half (declared in package.json
+# under `dsh.client`) draws the splash into the root `shell.overlay` slot.
+- insert:
+    - id: dsh-claude-moonblade
+      name: dsh-claude-moonblade

@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" width="640" height="300" role="img" aria-label="A moonlit night, a standing silhouette holding a sword, drifting clouds and embers">
+  <defs>
+    <linearGradient id="cmbPrevSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#080d20"/>
+      <stop offset=".6" stop-color="#0c1433"/>
+      <stop offset="1" stop-color="#05070f"/>
+    </linearGradient>
+    <radialGradient id="cmbPrevGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#fff3cf" stop-opacity=".85"/>
+      <stop offset=".45" stop-color="#f1d9a6" stop-opacity=".28"/>
+      <stop offset="1" stop-color="#f1d9a6" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="cmbPrevHill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#16203f"/>
+      <stop offset="1" stop-color="#070912"/>
+    </linearGradient>
+    <linearGradient id="cmbPrevBlade" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="#c9a96a"/>
+      <stop offset=".6" stop-color="#fbf1d6"/>
+      <stop offset="1" stop-color="#c9a96a"/>
+    </linearGradient>
+    <clipPath id="cmbPrevFrame">
+      <rect x="0" y="0" width="640" height="300" rx="14"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#cmbPrevFrame)">
+    <rect width="640" height="300" fill="url(#cmbPrevSky)"/>
+    <circle cx="474" cy="92" r="118" fill="url(#cmbPrevGlow)"/>
+    <circle cx="474" cy="92" r="36" fill="#f8eed2"/>
+    <circle cx="465" cy="85" r="6" fill="#e8d9b4" opacity=".5"/>
+    <circle cx="484" cy="101" r="4" fill="#e8d9b4" opacity=".4"/>
+    <g opacity=".55">
+      <ellipse cx="176" cy="196" rx="128" ry="12" fill="#131d3c"/>
+      <ellipse cx="238" cy="208" rx="86" ry="8" fill="#0e1730"/>
+    </g>
+    <g opacity=".42">
+      <ellipse cx="530" cy="176" rx="118" ry="10" fill="#131d3c"/>
+      <ellipse cx="450" cy="188" rx="78" ry="7" fill="#0b1328"/>
+    </g>
+    <path d="M0 226 Q 96 196 184 220 T 352 216 T 512 222 T 640 210 L 640 300 L 0 300 Z" fill="url(#cmbPrevHill)"/>
+    <path d="M0 254 Q 120 234 244 250 T 476 248 T 640 242 L 640 300 L 0 300 Z" fill="#070911"/>
+    <ellipse cx="316" cy="288" rx="72" ry="8" fill="#060810"/>
+    <path d="M316 168 q 13 0 17 13 q 3 11 -2 22 l 18 60 l -20 10 l -7 -37 l -7 40 l -22 -6 l 13 -67 q -8 -13 -2 -25 q 5 -10 12 -10 Z" fill="#0b0e1a"/>
+    <path d="M304 196 q -27 30 -22 68 l 13 2 q 1 -35 21 -57 Z" fill="#0c101d"/>
+    <circle cx="316" cy="161" r="13" fill="#0b0e1a"/>
+    <path d="M307 164 q 7 -17 20 -7 q 4 4 2 9 q -6 -7 -13 -3 q -6 3 -9 1 Z" fill="#161d31"/>
+    <path d="M290 236 L 238 148" stroke="url(#cmbPrevBlade)" stroke-width="2.4" stroke-linecap="round"/>
+    <path d="M287 240 L 281 226" stroke="#c9a96a" stroke-width="4.4" stroke-linecap="round"/>
+    <circle cx="240" cy="252" r="1.8" fill="#f5e6bc" opacity=".85"/>
+    <circle cx="256" cy="266" r="1.4" fill="#f5e6bc" opacity=".7"/>
+    <circle cx="272" cy="248" r="1.6" fill="#f5e6bc" opacity=".8"/>
+    <circle cx="352" cy="260" r="1.2" fill="#f5e6bc" opacity=".6"/>
+    <circle cx="122" cy="70" r="1.2" fill="#f5e6bc" opacity=".7"/>
+    <circle cx="196" cy="46" r="1" fill="#f5e6bc" opacity=".55"/>
+    <circle cx="572" cy="52" r="1.3" fill="#f5e6bc" opacity=".65"/>
+    <circle cx="540" cy="236" r="1" fill="#f5e6bc" opacity=".5"/>
+  </g>
+  <rect x=".5" y=".5" width="639" height="299" rx="14" fill="none" stroke="#c9a96a" stroke-opacity=".28"/>
+</svg>

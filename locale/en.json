@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Moonlit Sword Maiden · Boot animation",
+    "description": "Plays a fan-made Claude-desktop \"moonlit sword maiden\" opening over DSH at launch: line art to colour, blade light, subtitles and sound, then a translucent looping background. The crescent button at the bottom-right reopens settings (opacity, volume, replay, turn off); disable the bundle under Plugins to stop it. Bundles the unmodified 1080p HEVC videos (about 52 MB); when HEVC cannot play, an original vector scene is shown instead. Not an official Anthropic product; animation assets are CC BY-NC-ND 4.0 and must not be sold or republished in modified form.",
+    "detail": "docs/DETAIL.md"
+  }
+}

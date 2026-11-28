@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Moonlit sword maiden">
+  <defs>
+    <linearGradient id="cmbIconSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#101a3a"/>
+      <stop offset="1" stop-color="#070a18"/>
+    </linearGradient>
+    <radialGradient id="cmbIconGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#f3dca6" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#f3dca6" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="cmbIconBlade" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="#c9a96a"/>
+      <stop offset=".55" stop-color="#f7edd2"/>
+      <stop offset="1" stop-color="#c9a96a"/>
+    </linearGradient>
+    <mask id="cmbIconMoonMask">
+      <rect width="64" height="64" fill="#000"/>
+      <circle cx="28" cy="25" r="15.5" fill="#fff"/>
+      <circle cx="35.5" cy="18.5" r="13" fill="#000"/>
+    </mask>
+  </defs>
+  <rect x="1" y="1" width="62" height="62" rx="14" fill="url(#cmbIconSky)" stroke="#c9a96a" stroke-opacity=".35"/>
+  <circle cx="28" cy="25" r="30" fill="url(#cmbIconGlow)"/>
+  <circle cx="28" cy="25" r="15.5" fill="#f2deac" mask="url(#cmbIconMoonMask)"/>
+  <path d="M43.5 47.5 24.5 17.5" stroke="url(#cmbIconBlade)" stroke-width="3.2" stroke-linecap="round"/>
+  <path d="M22.6 20.4 28.4 16.6" stroke="#c9a96a" stroke-width="2.4" stroke-linecap="round"/>
+  <path d="M38.2 46.8 44.6 42.6" stroke="#c9a96a" stroke-width="2.6" stroke-linecap="round"/>
+  <circle cx="43.5" cy="47.5" r="2" fill="#f7edd2"/>
+  <circle cx="50" cy="14" r="1.4" fill="#f2deac" opacity=".9"/>
+  <circle cx="15" cy="41" r="1.1" fill="#f2deac" opacity=".7"/>
+  <circle cx="51" cy="30" r=".9" fill="#f2deac" opacity=".6"/>
+</svg>

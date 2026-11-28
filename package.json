@@ -1,0 +1,66 @@
+{
+  "name": "dsh-claude-moonblade",
+  "version": "0.1.0",
+  "description": "Moonlit Sword Maiden boot animation for DeepSeek Harness: plays the fan-made Claude-desktop opening on launch, with subtitles, skip, sound and a translucent looping background. · 月下持剑少女：DSH 启动开屏，内置原片并带原创矢量兜底。",
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json",
+    "./cordis.patch.yml": "./cordis.patch.yml"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "assets",
+    "locale",
+    "docs",
+    "icon.svg",
+    "README.md",
+    "NOTICE.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "boot-animation",
+    "splash",
+    "claude",
+    "moonblade"
+  ],
+  "engines": {
+    "node": ">=22",
+    "dsh": ">=0.2.2-rc.3 <0.3.0"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-layout",
+        "@deepseek-ai/dsh-client-locale"
+      ]
+    }
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/miludelongwang/dsh-claude-moonblade.git"
+  },
+  "homepage": "https://github.com/miludelongwang/dsh-claude-moonblade#readme",
+  "bugs": {
+    "url": "https://github.com/miludelongwang/dsh-claude-moonblade/issues"
+  },
+  "author": "miludelongwang",
+  "license": "SEE LICENSE IN LICENSE"
+}
